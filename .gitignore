@@ -1,0 +1,20 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+
+# Duplicate model package
+smart_retail_llm_package/
+smart_retail_llm_package.zip
+# Generated image crops
+sample_crops/
+validation_crops/
+
+# Backup files
+app_backup.py
+models_backup.py
+app_top5.py
+models_top5.py
